@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Josy</title>
+    <!-- Elegant and soft typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Pinyon+Script&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- Gatekeeper / Entry Screen -->
+    <div id="intro-screen" class="overlay">
+        <div class="intro-content">
+            <h1 class="title">My Dearest Josy</h1>
+            <p class="subtitle">A moment of quiet focus.</p>
+            <button id="enter-btn" class="action-btn">Enter</button>
+        </div>
+    </div>
+
+    <!-- Main Immersive Experience -->
+    <main id="letter-container" class="hidden">
+        <!-- Ambient background effect (JS controlled) -->
+        <canvas id="ambient-canvas"></canvas>
+
+        <article class="letter-content">
+            <!-- Scroll Indicator -->
+            <div class="scroll-prompt" id="scroll-prompt">
+                <span>Scroll slowly</span>
+                <div class="line-down"></div>
+            </div>
+
+            <!-- Content Sections (User Letter Content) -->
+            <section class="reveal-block">
+                <p class="salutation">My dearest Josy,</p>
+            </section>
+
+            <section class="reveal-block">
+                <p>It has only been three days, but in the quiet of my room here in South Africa, the silence feels heavy enough to crush my chest. I know you are going through so much right now. I know the weight of the world is forcing you to retreat and isolate, and I want you to know, more than anything, that I understand. You don't ever have to apologize for doing what you need to do to survive, to process, or to protect your peace.</p>
+            </section>
+
+            <section class="reveal-block">
+                <p>But God, I miss you. I miss you a lot, Josy. Like, <span class="emphasis">a lot a lot</span>. It is a physical ache, a constant, pulling need in my chest that constantly reminds me just how far away Germany really is. It is a strange kind of torture knowing that we are living in the exact same hour, looking at the exact same time on the clock, yet I can't reach through the distance to pull you close, to hold you together, or just to hear you breathe.</p>
+            </section>
+
+            <section class="reveal-block">
+                <p>This distance is hard. Not hearing your voice is even harder. But I need you to feel this deep in your bones: I am willing to go through every single second of this ache if it means I get to hear from you again. I will wait in this quiet for as long as it takes. My devotion to you does not waver just because things get dark or silent. You are my baby, and my ultimate priority is your well-being, even when it means I have to sit with missing you this intensely.</p>
+            </section>
+
+            <section class="reveal-block">
+                <p>Take the time you need to breathe, to heal, to gather your strength. Just remember that you do not have to carry it all alone, and you have a safe, unwavering harbor waiting for you right here. Whenever you are ready to let me back in—whenever you are ready to be held—I will be right here, exactly where you left me, completely yours.</p>
+            </section>
+
+            <section class="reveal-block">
+                <p>I just want to see my baby again, mahn. Please take care of yourself for me.</p>
+            </section>
+
+            <section class="reveal-block">
+                <p class="signature">Forever yours,<br><span class="sign-name">Svatava</span></p>
+            </section>
+        </article>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
